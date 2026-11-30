@@ -1,0 +1,165 @@
+{
+  "2026-01-01": {
+    "train_n": 6506,
+    "n": 2168,
+    "bot": 1680,
+    "text_bot": 1691,
+    "imitation_agreement": 2052,
+    "text_target": 1829,
+    "review": 461,
+    "review_ok": 165,
+    "correct": 1825,
+    "both_correct": 1590,
+    "transfers": 759,
+    "direct": 1707,
+    "direct_ok": 1660,
+    "queues": {
+      "Billing": {
+        "closed": 284,
+        "assigned": 346,
+        "correct": 223
+      },
+      "Filters & Consumables": {
+        "closed": 229,
+        "assigned": 286,
+        "correct": 183
+      },
+      "Installs & Demo": {
+        "closed": 306,
+        "assigned": 237,
+        "correct": 261
+      },
+      "Product Advice": {
+        "closed": 274,
+        "assigned": 239,
+        "correct": 218
+      },
+      "Repairs": {
+        "closed": 490,
+        "assigned": 621,
+        "correct": 444
+      },
+      "Returns & Replacement": {
+        "closed": 310,
+        "assigned": 235,
+        "correct": 263
+      },
+      "Warranty Claims": {
+        "closed": 275,
+        "assigned": 204,
+        "correct": 233
+      }
+    },
+    "top_errors": [
+      [
+        "Returns & Replacement",
+        "Repairs",
+        27
+      ],
+      [
+        "Product Advice",
+        "Returns & Replacement",
+        26
+      ],
+      [
+        "Billing",
+        "Returns & Replacement",
+        26
+      ],
+      [
+        "Repairs",
+        "Returns & Replacement",
+        24
+      ],
+      [
+        "Filters & Consumables",
+        "Repairs",
+        22
+      ]
+    ]
+  },
+  "2026-04-01": {
+    "train_n": 8676,
+    "n": 2135,
+    "bot": 1637,
+    "text_bot": 1628,
+    "imitation_agreement": 2001,
+    "text_target": 1790,
+    "direct": 1662,
+    "direct_ok": 1601,
+    "correct": 1786,
+    "both_correct": 1558,
+    "transfers": 772,
+    "review": 473,
+    "review_ok": 185,
+    "queues": {
+      "Billing": {
+        "closed": 255,
+        "assigned": 331,
+        "correct": 218
+      },
+      "Filters & Consumables": {
+        "closed": 207,
+        "assigned": 285,
+        "correct": 175
+      },
+      "Installs & Demo": {
+        "closed": 321,
+        "assigned": 230,
+        "correct": 261
+      },
+      "Product Advice": {
+        "closed": 269,
+        "assigned": 221,
+        "correct": 198
+      },
+      "Repairs": {
+        "closed": 498,
+        "assigned": 617,
+        "correct": 450
+      },
+      "Returns & Replacement": {
+        "closed": 326,
+        "assigned": 252,
+        "correct": 274
+      },
+      "Warranty Claims": {
+        "closed": 259,
+        "assigned": 199,
+        "correct": 210
+      }
+    },
+    "top_errors": [
+      [
+        "Product Advice",
+        "Repairs",
+        32
+      ],
+      [
+        "Returns & Replacement",
+        "Repairs",
+        31
+      ],
+      [
+        "Product Advice",
+        "Returns & Replacement",
+        31
+      ],
+      [
+        "Installs & Demo",
+        "Returns & Replacement",
+        29
+      ],
+      [
+        "Repairs",
+        "Returns & Replacement",
+        27
+      ]
+    ]
+  },
+  "production": {
+    "train": 10808,
+    "test": 2178,
+    "review": 482
+  }
+}

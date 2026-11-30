@@ -1,0 +1,26 @@
+KESTREL HOME | VARIANT B
+
+PRIVATE EVALUATOR MATERIAL
+kestrel/ is the complete working repository. Its root contains the committed
+predictions.csv, app.py, README.md, evaluation, fitted model, MEMO.pdf,
+FORM.md and Walkthrough.mp4. The original customer exports are excluded.
+Start with: cd kestrel, then python app.py.
+
+FOR THE SUBMISSION FORM
+Copy the answers from kestrel/FORM.md. The runtime score estimate is a
+forecast; there are no hidden outcomes in the pack. The hours entry covers
+this assisted build session, rounded; add your own review/submission time.
+
+PUBLIC LINKS STILL REQUIRED
+1. Create a public GitHub repository and upload only the contents of
+   public-demo/. Paste its URL in the GitHub field.
+2. Upload only kestrel/Walkthrough.mp4 to Google Drive, enable anyone with
+   the link to view, then paste the viewer link in the recording fields.
+   The video uses invented messages and generic explanations.
+3. Provide kestrel/ through a private evaluator channel or invite the
+   evaluator to a private repository. If the evaluator requires a public
+   predictions.csv, obtain a written publication exception first. The
+   supplied policy covers customer and operational data.
+
+Do not upload this whole ZIP to a public URL. public-demo/ is illustrative.
+The private model and real predictions are in kestrel/.
